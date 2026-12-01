@@ -10,7 +10,7 @@
 
 ## Progress Overview
 
-- [ ] Days 1–7 — Network+
+- [x] Days 1–7 — Network+
 - [ ] Days 8–14 — Security+
 - [ ] Days 15–28 — Linux
 - [ ] Days 29–42 — Python
