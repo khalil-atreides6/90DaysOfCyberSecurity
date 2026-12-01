@@ -10,7 +10,7 @@
 
 ## Progress Overview
 
-- [x] Days 1–7 — Network+
+- [ ] Days 1–7 — Network+
 - [ ] Days 8–14 — Security+
 - [ ] Days 15–28 — Linux
 - [ ] Days 29–42 — Python
@@ -29,7 +29,7 @@
 
 ### Daily Checklist
 
-- [ ] Day 1
+- [x] Day 1
 - [ ] Day 2
 - [ ] Day 3
 - [ ] Day 4
